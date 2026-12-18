@@ -92,4 +92,473 @@
     }
 
     .nav-btn.active {
-      background:
+      background: linear-gradient(135deg, var(--primary), #d97706);
+      color: #0f1020;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.3);
+    }
+
+    /* Pages */
+    .page {
+      display: none;
+      animation: pagePop 0.45s ease-out both;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    @keyframes pagePop {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* Hero Card */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      border-radius: 24px;
+      padding: 38px 32px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.38);
+      margin-bottom: 26px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #6ee7b7;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 12px;
+      background: linear-gradient(90deg, #fcd34d, var(--primary), #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      color: #f1f5f9;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 22px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 11px 19px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #ea580c);
+      color: #0f1020;
+      box-shadow: 0 8px 20px rgba(245, 158, 11, 0.28);
+    }
+
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.72);
+      color: #f8fafc;
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 24px rgba(16, 185, 129, 0.22);
+    }
+
+    /* Section Headings */
+    h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.55), transparent);
+    }
+
+    /* Grids & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(245, 158, 11, 0.55);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35), 0 0 22px rgba(245, 158, 11, 0.12);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+      color: #fde68a;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
+
+    .card .more {
+      color: var(--secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Skills Pills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .tag {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: #f1f5f9;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.89rem;
+      font-weight: 500;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .tag:hover {
+      transform: translateY(-3px);
+      border-color: var(--secondary);
+      background: rgba(16, 185, 129, 0.16);
+    }
+
+    /* Contact Section (Only Name & Phone) */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    /* Modal Popup */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 6, 15, 0.78);
+      backdrop-filter: blur(8px);
+      z-index: 50;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-overlay.show {
+      display: flex;
+      animation: fadeIn 0.22s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal-box {
+      background: #1a1c34;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      border-radius: 22px;
+      max-width: 480px;
+      width: 100%;
+      padding: 28px 26px;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      animation: popScale 0.26s ease-out;
+    }
+
+    @keyframes popScale {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #f8fafc;
+      font-size: 1.2rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: rgba(245, 158, 11, 0.3);
+    }
+
+    .modal-box h3 {
+      font-size: 1.35rem;
+      color: #fde68a;
+      margin-bottom: 10px;
+      padding-right: 32px;
+    }
+
+    .modal-box p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Multi-Page Navigation -->
+    <nav>
+      <div class="logo">Ankit.dev</div>
+      <div class="nav-links">
+        <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
+        <button class="nav-btn" onclick="openPage('skills', this)">Skills &amp; Wins</button>
+        <button class="nav-btn" onclick="openPage('projects', this)">Projects</button>
+      </div>
+    </nav>
+
+    <!-- PAGE 1: HOME -->
+    <div id="home" class="page active">
+      <div class="hero">
+        <div class="badge">✨ CSE (Data Science) • Tech Enthusiast • Leader &amp; Writer</div>
+        <h1>Hi, I'm Ankit 👋</h1>
+        <p class="subtitle">Student at Sir M. Visvesvaraya Institute of Technology (Sir MVIT), Bengaluru</p>
+        <p>
+          I'm a curious builder, problem-solver, and creative writer who loves blending technology with communication.
+          Alongside sharpening my skills in Python, Data Structures &amp; Algorithms, and Data Science, I actively lead
+          teams, manage college events, and communicate fluently in both <strong>Hindi &amp; English</strong>.
+          Always focused on building practical projects, learning new technologies, and growing as an engineer.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/ankit-babu-ab021538b" target="_blank">💼 LinkedIn</a>
+          <a class="btn btn-secondary" href="https://leetcode.com/u/ankit_commits" target="_blank">⚡ LeetCode</a>
+          <a class="btn btn-secondary" href="mailto:ankitbsoft1511@gmail.com">✉️ Email Me</a>
+          <a class="btn btn-secondary" href="tel:+918002521241">📞 Call Me</a>
+        </div>
+      </div>
+
+      <h2>Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-label">Name</div>
+          <div class="contact-value">Ankit</div>
+        </div>
+        <a class="contact-card" href="tel:+918002521241">
+          <div class="contact-label">Phone</div>
+          <div class="contact-value">+91 80025 21241</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- PAGE 2: SKILLS & ACHIEVEMENTS -->
+    <div id="skills" class="page">
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <span class="tag">Python</span>
+        <span class="tag">Data Structures &amp; Algorithms</span>
+        <span class="tag">C Programming</span>
+        <span class="tag">Java (Learning)</span>
+        <span class="tag">File Handling &amp; CSV</span>
+        <span class="tag">CLI Application Dev</span>
+        <span class="tag">HTML &amp; CSS</span>
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">Problem Solving</span>
+      </div>
+
+      <h2>Soft Skills &amp; Strengths</h2>
+      <div class="skills">
+        <span class="tag">Bilingual Communication (Hindi &amp; English)</span>
+        <span class="tag">Creative Writing (Writer)</span>
+        <span class="tag">Leadership &amp; Team Management</span>
+        <span class="tag">Event Management</span>
+        <span class="tag">Volunteering &amp; Coordination</span>
+        <span class="tag">Quiz &amp; General Knowledge</span>
+      </div>
+
+      <h2>Highlights &amp; Achievements</h2>
+      <div class="grid">
+        <div class="card" onclick="openModal('🏆 2nd Place — College Quiz Club', 'Led my college team to secure 2nd Position in the Quiz Club competition, combining quick thinking, strong general knowledge, and calm coordination under pressure.')">
+          <h3>🏆 Quiz Club — 2nd Position</h3>
+          <p>Secured 2nd place in college quiz competition while leading the team.</p>
+          <span class="more">Tap to view details →</span>
+        </div>
+
+        <div class="card" onclick="openModal('🎤 Event Management & Volunteering', 'Managed and volunteered across multiple college events—handling coordination, crowd management, team communication, and smooth execution.')">
+          <h3>🎤 Event Management</h3>
+          <p>Experienced in organizing and volunteering for multiple campus events.</p>
+          <span class="more">Tap to view details →</span>
+        </div>
+
+        <div class="card" onclick="openModal('✍️ Creative Writer', 'I write original poems, thoughts, and stories in both Hindi and English—bringing clarity, empathy, and strong expression into everything I build.')">
+          <h3>✍️ Writer &amp; Storyteller</h3>
+          <p>Fluent writer expressing ideas clearly in Hindi and English.</p>
+          <span class="more">Tap to view details →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 3: PROJECTS -->
+    <div id="projects" class="page">
+      <h2>My Projects</h2>
+      <div class="grid">
+        <div class="card" onclick="openModal('Hostel Expense Tracker', 'A practical Python CLI tool to record and track daily hostel expenses with persistent CSV storage, input validation, and automatic total calculation.', 'https://github.com/ankitbsoft7203-tech/hostel-expense-tracker')">
+          <h3>Hostel Expense Tracker</h3>
+          <p>Python CLI app to manage daily hostel expenses using CSV storage.</p>
+          <span class="more">Click for popup details →</span>
+        </div>
+
+        <div class="card" onclick="openModal('Simple CLI Calculator', 'A clean, menu-driven Python calculator built to strengthen core concepts like functions, loops, conditional logic, and clean error handling.', 'https://github.com/ankitbsoft7203-tech/simple-cli-calculator')">
+          <h3>Simple CLI Calculator</h3>
+          <p>Menu-driven calculator practicing Python functions and error handling.</p>
+          <span class="more">Click for popup details →</span>
+        </div>
+
+        <div class="card" onclick="openModal('LeetCode Python Solutions', 'My consistent Data Structures & Algorithms practice repository where I document clean Python solutions and problem-solving patterns.', 'https://leetcode.com/u/ankit_commits')">
+          <h3>LeetCode Python Solutions</h3>
+          <p>Ongoing DSA practice log and problem-solving solutions in Python.</p>
+          <span class="more">Click for popup details →</span>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Ankit • Built with Passion, Code &amp; Creativity</p>
+    </footer>
+  </div>
+
+  <!-- Popup Modal -->
+  <div id="modal" class="modal-overlay" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="forceCloseModal()">×</button>
+      <h3 id="modal-title">Title</h3>
+      <p id="modal-desc">Description</p>
+      <a id="modal-link" class="btn btn-primary" href="#" target="_blank" style="display:none;">Open Link →</a>
+    </div>
+  </div>
+
+  <script>
+    function openPage(pageId, btn) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function openModal(title, desc, link) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-desc').textContent = desc;
+      const linkBtn = document.getElementById('modal-link');
+      if (link) {
+        linkBtn.href = link;
+        linkBtn.style.display = 'inline-flex';
+      } else {
+        linkBtn.style.display = 'none';
+      }
+      document.getElementById('modal').classList.add('show');
+    }
+
+    function forceCloseModal() {
+      document.getElementById('modal').classList.remove('show');
+    }
+
+    function closeModal(e) {
+      if (e.target.id === 'modal') forceCloseModal();
+    }
+  </script>
+</body>
+</html>
